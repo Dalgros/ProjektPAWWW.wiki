@@ -1,5 +1,6 @@
 ## Sklep internetowy - administracja
-**Panel administracyjny sklepu internetowego, który umożliwia zarządzanie towarem i klientami sklepu wielu administratorom. **
+**Panel administracyjny sklepu internetowego, który umożliwia zarządzanie towarem i klientami sklepu wielu administratorom.**
+
 1. wiele kont administracyjnych (bez rejestracji)
 2. przeglądanie/edycja/dodawanie/usuwanie danych o towarze (nazwa, kategoria, cena, liczba sztuk) - 2 pkt
 3. przeglądanie danych o użytkownikach (klientach sklepu) - 1 pkt
